@@ -1,12 +1,14 @@
 # SignalDesk
 
+[**Try the interactive demo**](https://coolbug9860.github.io/SignalDesk/) · [Setup](#run-the-dashboard-locally) · [Test results](https://github.com/coolbug9860/SignalDesk/actions/workflows/ci.yml) · [MIT licence](LICENSE)
+
 SignalDesk helps market researchers decide which report topics deserve a closer look. It combines news and public records with AI suggestions, checks source references and ranks potential topics for editorial review.
 
 For example, a factory expansion might suggest a report on industrial robotics. A researcher can inspect the original announcement, check its date and decide whether the event merits a wider study. One expansion alone cannot establish market growth.
 
 ## Explore a sample research decision
 
-Open [docs/index.html](docs/index.html) in your browser after downloading the source. The demo runs locally without an account or API key. Select a topic, remove its source, then restore it. Compare a dated pilot with the undated proposal under Healthcare. Scores are illustrative. The matching code comes from the application.
+Use the [hosted demo](https://coolbug9860.github.io/SignalDesk/) or open `docs/index.html` after downloading the source. The demo runs locally without an account or API key. Select a topic, remove its source, then restore it. Compare a dated pilot with the undated proposal under Healthcare. Scores are illustrative. The matching code comes from the application.
 
 ![SignalDesk dashboard with synthetic research topics](docs/dashboard.jpg)
 
