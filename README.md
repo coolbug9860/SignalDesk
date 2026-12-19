@@ -4,6 +4,16 @@ SignalDesk helps market researchers decide which report topics deserve a closer 
 
 For example, a factory expansion might suggest a report on industrial robotics. A researcher can inspect the original announcement, check its date and decide whether the event merits a wider study. One expansion alone cannot establish market growth.
 
+## Explore a sample research decision
+
+Open [docs/index.html](docs/index.html) in your browser after downloading the source. The demo runs locally without an account or API key. Select a topic, remove its source, then restore it. Compare a dated pilot with the undated proposal under Healthcare. Scores are illustrative. The matching code comes from the application.
+
+![SignalDesk dashboard with synthetic research topics](docs/dashboard.jpg)
+
+*Full dashboard with synthetic records. The browser demo focuses on source matching and exports a short text brief.*
+
+[Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Report an issue](https://github.com/coolbug9860/SignalDesk/issues)
+
 ## Try the evidence check offline
 
 With Node.js 24, open a terminal in the folder containing SignalDesk. If you downloaded a GitHub ZIP, use the extracted folder name in the first command. This example uses synthetic records and the same [evidence resolver](src/services/evidence.ts) as the application. It needs no npm install, account or API key.

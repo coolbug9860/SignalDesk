@@ -1,0 +1,8 @@
+const records = [
+['Industrial robotics','Automotive',91,'Factory group orders 80 inspection robots','Procurement bulletin','A signed order gives a unit count and a delivery window.','Compare the contract with orders from two unrelated manufacturers.','How much of the order replaces existing equipment?'],
+['Grid battery storage','Energy',84,'Utility awards two grid storage contracts','Grid operator','Two awards identify a buyer and planned capacity.','Check commissioning dates and whether both sites share one funding source.','What capacity will reach commercial operation this year?'],
+['Digital pathology','Healthcare',76,'Hospital network starts a slide scanner pilot','Hospital bulletin','A pilot shows interest, but the hospital has not approved a wider rollout.','Request the evaluation results and the budget decision.','What would trigger a network-wide purchase?'],
+['Liquid cooling','IT & Telecom',69,'Data centre seeks bids for cooling systems','Tender register','A tender describes requirements. The buyer could still cancel it.','Track the award notice and compare the winning specifications.','Which bidders can meet the power density target?'],
+['Reusable packaging','Retail & E-Commerce',54,'Retail chain tests returnable shipping crates','Trade bulletin','A single route provides little evidence of system-wide savings.','Look for independent cost data across several routes.','How often does each crate return in usable condition?'],
+['Remote monitoring','Healthcare',38,'Clinic publishes an undated device concept','Clinic bulletin','The source has no publication date. It cannot support a dated recommendation.','Find a dated primary record before assessing this topic.','Has a clinic committed to a purchase?']
+];

@@ -258,7 +258,7 @@ export default function OpportunityDetail() {
 
           {/* left: identity */}
           <div className="flex items-start gap-4 flex-1 min-w-0">
-            <div className="w-9 h-9 bg-[#1A3668] rounded-sm flex items-center justify-center font-bold text-white text-lg shrink-0 shadow">K</div>
+            <div className="w-9 h-9 bg-[#1A3668] rounded-sm flex items-center justify-center font-bold text-white text-lg shrink-0 shadow">S</div>
             <div className="min-w-0">
               <div className="flex items-center gap-2 mb-1.5 flex-wrap">
                 <span className="text-[9px] font-black px-2 py-0.5 bg-[#1A3668] text-white rounded-sm uppercase tracking-widest">{s.vertical}</span>

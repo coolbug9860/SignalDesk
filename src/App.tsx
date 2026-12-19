@@ -244,7 +244,7 @@ const handleSelectSuggestion = (s: ReportSuggestion | null) => {
     <div className="flex h-screen bg-bg font-sans text-ink">
       {/* SIDEBAR */}
       <aside className="w-16 bg-navy flex flex-col items-center py-6 gap-8 text-white">
-        <div className="w-10 h-10 bg-brand-red rounded-sm flex items-center justify-center font-bold text-xl cursor-default shadow-lg">K</div>
+        <div className="w-10 h-10 bg-brand-red rounded-sm flex items-center justify-center font-bold text-xl cursor-default shadow-lg">S</div>
         <div className="flex flex-col gap-6">
           <button title="Intelligence Layers" className="w-8 h-8 flex items-center justify-center border border-white/20 rounded hover:bg-white/10 transition-colors"><Layers size={20} /></button>
           <button title="Market Trends" className="w-8 h-8 flex items-center justify-center border border-white/20 rounded hover:bg-white/10 transition-colors"><TrendingUp size={20} /></button>

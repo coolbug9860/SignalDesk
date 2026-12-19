@@ -22,3 +22,15 @@ Keep automated tests independent of live services. Use fixed dates and mocked pr
 ## Open a pull request
 
 Explain the user-facing impact, link any related issue and list the checks you ran. Identify any checks you skipped. Include a redacted before-and-after example for ranking changes. Document new settings in `.env.example` with blank credentials.
+
+## Try a small change
+
+Open [the demo](docs/index.html) locally. Select Healthcare and compare the dated pilot with the undated concept. Removing and restoring a record should change its status only when the source passes validation. Check that a downloaded brief reflects the current status.
+
+The demo bundles the application resolver. After editing it, run the following from the repository root and commit the updated bundle with your change.
+
+```sh
+npx esbuild src/services/evidence.ts --bundle --format=iife --global-name=Evidence --outfile=docs/evidence.js
+```
+
+See the [roadmap](ROADMAP.md) for proposed improvements. Small documentation corrections and reproducible test cases are welcome.

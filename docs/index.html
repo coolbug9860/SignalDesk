@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignalDesk | Market research with traceable sources</title>
+<meta name="description" content="Try SignalDesk’s evidence checker on six sample reports. Match each proposal to its source, test missing evidence and export a research brief.">
+<link rel="icon" href="signal.svg"><link rel="stylesheet" href="style.css">
+<script defer src="evidence.js"></script><script defer src="records.js"></script><script defer src="demo.js"></script></head>
+<body><header><nav><a class="brand" href="./"><img src="signal.svg" width="35" height="35" alt="">SignalDesk</a>
+<a href="#product">Dashboard</a><a href="https://github.com/coolbug9860/SignalDesk">GitHub ↗</a></nav>
+<div class="intro"><div><div class="label">OPEN SOURCE &nbsp; / &nbsp; MARKET RESEARCH</div>
+<h1>Which signals deserve<br> a closer look<span>?</span></h1>
+<p>Trace a report idea back to the record behind it. Remove that record and see what happens to the recommendation.</p></div>
+<svg viewBox="0 0 340 170" aria-hidden="true"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#43617d"/></pattern></defs><rect width="340" height="170" fill="url(#grid)"/><g stroke="#6586a4" fill="none"><path d="M2 122H342M2 82H342M242 2V162" stroke-dasharray="3 5"/><path d="M2 132L62 102L102 122L142 82L182 102L242 62L282 82L342 62" stroke-width="2"/></g><path d="M2 112L62 122L102 82L142 102L182 62L222 82L242 22L282 62L342 42" fill="none" stroke="#65ead0" stroke-width="3"/><circle cx="242" cy="22" r="17" fill="#65ead0" opacity=".18"/><circle cx="242" cy="22" r="6" fill="#65ead0"/></svg></div></header>
+<main><section aria-label="Interactive evidence demo">
+<div class="bar"><h2>Evidence desk</h2><small>Interactive demo · Synthetic data</small></div>
+<div class="grid"><div class="left"><div class="filters"><select id="sector" aria-label="Filter by sector"><option value="">All sectors</option></select><button id="saved" aria-pressed="false">Saved (0)</button></div><div id="list"></div></div>
+<article id="detail" aria-live="polite"></article></div>
+<p class="note">The sample scores and research notes are illustrative. The source check runs SignalDesk’s actual matching code in your browser. A match confirms that a dated record exists in this sample. It cannot establish whether the claim is true. Saved topics reset on reload.</p></section>
+<section id="product"><div class="label">THE FULL APPLICATION</div><h2>From source feed to editorial shortlist</h2><p>Run the dashboard locally to collect public records, generate research topics, review the original evidence and export Word briefs. Live analysis needs a Gemini key and may use paid quota.</p>
+<figure><img src="dashboard.jpg" loading="lazy" alt="SignalDesk dashboard showing five sample topics ranked beside their source records"><figcaption>SignalDesk dashboard running locally with synthetic inputs. The interactive example above works without credentials.</figcaption></figure>
+<a class="primary" href="https://github.com/coolbug9860/SignalDesk#run-the-dashboard-locally">Get started on GitHub ↗</a></section>
+<footer>© 2026 Chetan Channe · MIT License <a href="https://github.com/coolbug9860/SignalDesk/issues">Send feedback ↗</a></footer></main></body></html>

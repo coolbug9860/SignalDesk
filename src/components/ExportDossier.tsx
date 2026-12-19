@@ -89,7 +89,7 @@ export const ExportDossier = React.forwardRef<HTMLDivElement, ExportDossierProps
                 width: '32px', height: '32px', backgroundColor: C.red,
                 borderRadius: '4px', display: 'flex', alignItems: 'center',
                 justifyContent: 'center', fontSize: '18px', fontWeight: 900, color: C.white,
-              }}>K</div>
+              }}>S</div>
               <span style={{ color: C.white, fontWeight: 900, fontSize: '14px', letterSpacing: '3px', textTransform: 'uppercase' }}>SIGNALDESK</span>
               <span style={{ color: C.lightBlue, fontWeight: 300, fontSize: '13px', letterSpacing: '2px', textTransform: 'uppercase' }}>Strategic Research OS</span>
             </div>
