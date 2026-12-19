@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="512" viewBox="0 0 1120 512" font-family="Arial, Helvetica, sans-serif"><title>How SignalDesk turns news into research briefs</title>
+<rect x="0" y="0" width="1120" height="512" rx="18" fill="#102940"/>
+<rect x="0" y="111" width="1120" height="401" rx="18" fill="#f1f5f7"/>
+<rect x="0" y="92" width="1120" height="40" rx="0" fill="#f1f5f7"/>
+<rect x="0" y="88" width="1120" height="23" rx="0" fill="#102940"/>
+<text x="34" y="37" font-size="16" font-weight="700" fill="#75edcf">SIGNALDESK    /    ILLUSTRATIVE EXAMPLE</text>
+<text x="34" y="81" font-size="38" font-weight="700" fill="white">From news to a research brief</text>
+<path d="M816 24h270" fill="none" stroke="#254258" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M816 44h270" fill="none" stroke="#254258" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M816 64h270" fill="none" stroke="#254258" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M816 84h270" fill="none" stroke="#254258" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M816 66l35-10 26 14 35-29 30 11 50-24 46 31 48-20" fill="none" stroke="#63e4c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="992" cy="28" r="7" fill="#63e4c7" stroke="#102940" stroke-width="3"/>
+<rect x="26" y="136" width="336" height="224" rx="14" fill="white"/>
+<rect x="42" y="152" width="48" height="48" rx="12" fill="#dff6ef"/>
+<g transform="translate(49 159)">
+<path d="M4 6h26v23H4z M9 12h8v7H9z M22 12h3 M22 18h3 M9 24h16" fill="none" stroke="#096b61" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="280" y="184" font-size="26" font-weight="700" fill="#096b61">01</text>
+<text x="45" y="238" font-size="25" font-weight="700" fill="#112f48">Read the news</text>
+<text x="45" y="274" font-size="20" font-weight="400" fill="#40596a">A procurement notice lists</text>
+<text x="45" y="301" font-size="20" font-weight="400" fill="#40596a">an order for 80 inspection</text>
+<text x="45" y="328" font-size="20" font-weight="400" fill="#40596a">robots at one factory.</text>
+<path d="M367 245h19m-7-7 7 7-7 7" fill="none" stroke="#096b61" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="136" width="336" height="224" rx="14" fill="white"/>
+<rect x="408" y="152" width="48" height="48" rx="12" fill="#dff6ef"/>
+<g transform="translate(415 159)">
+<path d="M24 14a10 10 0 1 1-20 0a10 10 0 1 1 20 0 M21 21l9 9 M10 14l3 3 6-6" fill="none" stroke="#096b61" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="646" y="184" font-size="26" font-weight="700" fill="#096b61">02</text>
+<text x="411" y="238" font-size="25" font-weight="700" fill="#112f48">Check the source</text>
+<text x="411" y="274" font-size="20" font-weight="400" fill="#40596a">AI suggests a robotics report.</text>
+<text x="411" y="301" font-size="20" font-weight="400" fill="#40596a">SignalDesk checks the source</text>
+<text x="411" y="328" font-size="20" font-weight="400" fill="#40596a">link and publication date.</text>
+<path d="M733 245h19m-7-7 7 7-7 7" fill="none" stroke="#096b61" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="758" y="136" width="336" height="224" rx="14" fill="white"/>
+<rect x="774" y="152" width="48" height="48" rx="12" fill="#dff6ef"/>
+<g transform="translate(781 159)">
+<path d="M7 3h13l7 7v20H7z M20 3v8h7 M12 17h10 M12 23h7" fill="none" stroke="#096b61" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1012" y="184" font-size="26" font-weight="700" fill="#096b61">03</text>
+<text x="777" y="238" font-size="25" font-weight="700" fill="#112f48">Plan the research</text>
+<text x="777" y="274" font-size="20" font-weight="400" fill="#40596a">Editors review ranked topics</text>
+<text x="777" y="301" font-size="20" font-weight="400" fill="#40596a">and export a brief. How many</text>
+<text x="777" y="328" font-size="20" font-weight="400" fill="#40596a">robots replace older units?</text>
+<rect x="26" y="382" width="1068" height="106" rx="13" fill="#fff1d9"/>
+<path d="M47 411l10-17 10 17z M57 401v4 M57 408v.2" fill="none" stroke="#8f4c11" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="79" y="412" font-size="22" font-weight="700" fill="#82430c">What if the source is missing?</text>
+<text x="79" y="444" font-size="20" font-weight="400" fill="#674526">SignalDesk holds the idea back. A dated record lets an editor inspect the claim.</text>
+<text x="79" y="471" font-size="20" font-weight="400" fill="#674526">One order alone cannot prove that the market is growing.</text>
+</svg>

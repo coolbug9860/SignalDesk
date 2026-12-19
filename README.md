@@ -1,14 +1,21 @@
 # SignalDesk
 
+SignalDesk helps market researchers **decide which report ideas to pursue**. It turns news and public records into a ranked shortlist, links each suggestion to its source and exports research briefs for editorial review.
+
+<picture>
+  <source media="(max-width: 700px)" srcset="docs/workflow-mobile.svg">
+  <img src="docs/workflow.svg" width="100%" alt="A factory orders 80 inspection robots. SignalDesk checks an AI-proposed report topic against a dated source. Without one the topic is held back. Editors can review ranked topics and export a research brief.">
+</picture>
+
 [**Try the interactive demo**](https://coolbug9860.github.io/SignalDesk/) · [Setup](#run-the-dashboard-locally) · [Test results](https://github.com/coolbug9860/SignalDesk/actions/workflows/ci.yml) · [MIT licence](LICENSE)
 
-SignalDesk helps market researchers decide which report topics deserve a closer look. It combines news and public records with AI suggestions, checks source references and ranks potential topics for editorial review.
+## Try the source check
 
-For example, a factory expansion might suggest a report on industrial robotics. A researcher can inspect the original announcement, check its date and decide whether the event merits a wider study. One expansion alone cannot establish market growth.
+Open the [demo](https://coolbug9860.github.io/SignalDesk/) and select **Industrial robotics**. Click **Remove source** to see the topic lose its score, then **Restore source** to bring it back. Under **Healthcare**, compare the dated pilot with the undated proposal.
 
-## Explore a sample research decision
+The demo uses synthetic records, illustrative scores and the application's source matching code. No account or API key is required. To try it offline, open `docs/index.html` after downloading the source.
 
-Use the [hosted demo](https://coolbug9860.github.io/SignalDesk/) or open `docs/index.html` after downloading the source. The demo runs locally without an account or API key. Select a topic, remove its source, then restore it. Compare a dated pilot with the undated proposal under Healthcare. Scores are illustrative. The matching code comes from the application.
+## Full dashboard
 
 ![SignalDesk dashboard with synthetic research topics](docs/dashboard.jpg)
 
